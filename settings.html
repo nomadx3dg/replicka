@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcfcfc" />
+    <script src="boot.js"></script>
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="Settings for the nomadx3dg portfolio: theme, motion and performance."
+    />
+    <title>Settings — nomadx3dg</title>
+    <link rel="icon" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <noscript
+      ><div class="nojs">
+        <div>
+          <div class="nojs-mark">!</div>
+          <h1>JavaScript is required</h1>
+          <p>
+            This website needs JavaScript to run. Please enable JavaScript in your browser settings
+            (or turn off any script blocker), then reload the page.
+          </p>
+        </div>
+      </div></noscript
+    >
+    <div id="legacy-note" role="alert">
+      Heads up: parts of this page need a newer browser or didn’t finish loading. Everything is
+      still readable. Try refreshing or updating your browser.
+    </div>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html">nomadx3dg</a>
+        <a class="glass nav-contact" href="index.html">← back to site</a>
+      </div>
+    </header>
+    <main class="page">
+      <h1 class="page-title">settings</h1>
+      <p class="page-lead">Saved on this device only. Changes apply right away.</p>
+      <section class="setting">
+        <div>
+          <h2 id="s-theme">Theme</h2>
+          <p>Follow your device, or pick one. The ◐ button on the home page changes this too.</p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="s-theme" data-setting="theme">
+          <button type="button" role="radio" data-value="system">System</button
+          ><button type="button" role="radio" data-value="light">Light</button
+          ><button type="button" role="radio" data-value="dark">Dark</button>
+        </div>
+      </section>
+      <section class="setting">
+        <div>
+          <h2 id="s-tap">Tap to continue</h2>
+          <p>
+            Tap anywhere on the home page to jump to the next section. Links and buttons still work.
+          </p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="s-tap" data-setting="tap">
+          <button type="button" role="radio" data-value="on">On</button
+          ><button type="button" role="radio" data-value="off">Off</button>
+        </div>
+      </section>
+      <section class="setting">
+        <div>
+          <h2 id="s-blur">Scroll blur</h2>
+          <p>A soft blur while you scroll fast. It never runs in calm or lite mode.</p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="s-blur" data-setting="blur">
+          <button type="button" role="radio" data-value="on">On</button
+          ><button type="button" role="radio" data-value="off">Off</button>
+        </div>
+      </section>
+      <section class="setting">
+        <div>
+          <h2 id="s-motion">Motion</h2>
+          <p>
+            Reduced stops animations, smooth scrolling and blur. System follows your device’s
+            reduce-motion setting.
+          </p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="s-motion" data-setting="motion">
+          <button type="button" role="radio" data-value="system">System</button
+          ><button type="button" role="radio" data-value="full">Full</button
+          ><button type="button" role="radio" data-value="reduced">Reduced</button>
+        </div>
+      </section>
+      <section class="setting">
+        <div>
+          <h2 id="s-perf">Performance</h2>
+          <p>Lite turns off heavy effects on slower phones. Auto decides from your device.</p>
+        </div>
+        <div class="segmented" role="radiogroup" aria-labelledby="s-perf" data-setting="perf">
+          <button type="button" role="radio" data-value="auto">Auto</button
+          ><button type="button" role="radio" data-value="on">Lite</button
+          ><button type="button" role="radio" data-value="off">Full</button>
+        </div>
+      </section>
+      <section class="setting">
+        <div>
+          <h2>GitHub data</h2>
+          <p>
+            Repo stats, pinned projects and the pixel wall are cached for a while. Clear the cache
+            to fetch everything again.
+          </p>
+        </div>
+        <button class="glass" type="button" id="refresh-data">refresh data</button>
+      </section>
+      <div class="settings-actions">
+        <button class="glass" type="button" id="reset-settings">reset to defaults</button>
+      </div>
+      <p class="settings-status" id="settings-status" role="status"></p>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-bottom">
+        <p>made with love by Nomad</p>
+        <a href="index.html">back to site ↑</a>
+      </div>
+    </footer>
+    <script src="settings.js"></script>
+  </body>
+</html>

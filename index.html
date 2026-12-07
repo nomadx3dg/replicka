@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fcfcfc" />
+    <script src="boot.js"></script>
+    <meta
+      name="description"
+      content="Nomad (nomadx3dg), a student and maker from Indonesia building small, slightly weird tools: a 3D terminal renderer, a chess engine that learns your style, and a language model trained from scratch."
+    />
+    <meta property="og:title" content="Nomad — nomadx3dg" />
+    <meta
+      property="og:description"
+      content="Builder / wanderer / tinkerer. Small, slightly weird tools and half-finished experiments."
+    />
+    <meta property="og:image" content="https://github.com/nomadx3dg.png?size=400" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nomad",
+        "alternateName": "nomadx3dg",
+        "sameAs": ["https://github.com/nomadx3dg", "https://www.tiktok.com/@nomadx3dg"]
+      }
+    </script>
+    <title>Nomad — nomadx3dg | Student & Maker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <noscript
+      ><div class="nojs">
+        <div>
+          <div class="nojs-mark">!</div>
+          <h1>JavaScript is required</h1>
+          <p>
+            This website needs JavaScript to run. Please enable JavaScript in your browser settings
+            (or turn off any script blocker), then reload the page.
+          </p>
+        </div>
+      </div></noscript
+    >
+    <div id="legacy-note" role="alert">
+      Heads up: parts of this page need a newer browser or didn’t finish loading. Everything is
+      still readable. Try refreshing or updating your browser.
+    </div>
+    <a class="skip" href="#projects">skip to content</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="squircle" clipPathUnits="objectBoundingBox">
+          <path
+            d="M.22,0H.78C.93,0 1,.07 1,.22V.78C1,.93 .93,1 .78,1H.22C.07,1 0,.93 0,.78V.22C0,.07 .07,0 .22,0Z"
+          />
+        </clipPath>
+      </defs>
+    </svg>
+    <div id="mb" aria-hidden="true"></div>
+    <div id="deck">
+      <b id="deck-n">01</b><span id="deck-h">tap anywhere to continue</span
+      ><button type="button" id="deck-t" aria-label="Tap to continue is on" aria-pressed="true">
+        on
+      </button>
+    </div>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="brand" href="#top">nomadx3dg</a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#projects">projects</a><a href="#about">about</a><a href="#stack">stack</a
+          ><a href="#wall">wall</a><a href="#links">links</a>
+          <a class="glass nav-contact" href="#contact">reach out</a>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            title="Toggle theme"
+          >
+            <span class="theme-icon">◐</span>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mobile-menu" aria-hidden="true">
+      <nav>
+        <a href="#projects">projects</a><a href="#about">about</a><a href="#stack">stack</a
+        ><a href="#wall">wall</a><a href="#links">links</a><a href="#contact">reach out</a
+        ><a href="settings.html">settings</a>
+      </nav>
+      <p>builder / wanderer / tinkerer</p>
+    </div>
+
+    <main id="top">
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <h1 class="wordmark" aria-label="Nomad">
+              <span>N</span><span>o</span><span>m</span><span>a</span><span>d</span>
+            </h1>
+            <p class="hero-sub">nomadx3dg · builder / wanderer / tinkerer</p>
+          </div>
+          <div class="hero-side">
+            <div class="vertical-note">
+              <p>student &amp; maker<br />based in indonesia</p>
+              <span></span><b>⌄</b>
+            </div>
+            <div class="orbit" aria-hidden="true">
+              <span class="orbit-symbol">○</span><span class="orbit-symbol s2">×</span
+              ><span class="orbit-symbol s3">□</span><span class="orbit-symbol s4">△</span
+              ><span class="orbit-symbol s5">⊕</span><span class="orbit-symbol s6">◌</span
+              ><span class="orbit-symbol s7">⌁</span><span class="orbit-symbol s8">◇</span
+              ><span class="orbit-symbol s9">○</span><span class="orbit-symbol s10">╱</span
+              ><span class="orbit-symbol s11">⊙</span><span class="orbit-symbol s12">⌘</span
+              ><span class="orbit-symbol s13">△</span><span class="orbit-symbol s14">○</span
+              ><span class="orbit-symbol">×</span><span class="orbit-symbol">□</span>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#intro"><span>tap or scroll to explore</span><i></i></a>
+      </section>
+
+      <section class="intro section-pad" id="intro">
+        <div class="container">
+          <h2 class="manifesto reveal">
+            <span class="eyebrow">nomad is a student &amp; maker building</span
+            ><span class="display-lines"
+              ><span>weird tools</span><span>&amp; half-built</span><span>experiments</span></span
+            ><span class="eyebrow bottom-line">usually late at night.</span>
+          </h2>
+        </div>
+      </section>
+
+      <section class="projects section-pad" id="projects">
+        <div class="container">
+          <div class="section-kicker reveal">
+            <span>selected work</span><span id="proj-count">01 — 04</span>
+          </div>
+          <div class="project-feature reveal" data-project="cubicle" data-pinned="1">
+            <div>
+              <p class="tiny-label">terminal · rust · graphics</p>
+              <h2 class="project-title">Cubicle</h2>
+              <p class="project-desc">
+                Interactive 3D renderer for your terminal. It draws lit, spinning models as ASCII,
+                coloured ASCII or half-block colour, turns PNGs into ASCII, and takes keyboard,
+                mouse or touch (it runs in Termux on a phone). A pure CPU rasteriser with two
+                dependencies, plus an optional wgpu GPU backend.
+              </p>
+              <div class="button-row">
+                <a
+                  class="glass glass-accent"
+                  href="https://github.com/nomadx3dg/cubicle"
+                  target="_blank"
+                  rel="noreferrer"
+                  >view source <span>↗︎</span></a
+                ><button class="glass" type="button" data-copy="cargo run --release">
+                  copy cargo run <span>⧉</span>
+                </button>
+              </div>
+              <dl class="stats" data-repo="cubicle">
+                <div>
+                  <dt>language</dt>
+                  <dd data-k="language">rust</dd>
+                </div>
+                <div>
+                  <dt>stars</dt>
+                  <dd data-k="stars">0</dd>
+                </div>
+                <div>
+                  <dt>forks</dt>
+                  <dd data-k="forks">0</dd>
+                </div>
+                <div>
+                  <dt>last push</dt>
+                  <dd data-k="pushed">25d ago</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="project-art" aria-label="Abstract terminal renderer preview">
+              <div class="terminal-top"><i></i><i></i><i></i><span>cubicle — terminal</span></div>
+              <div class="terminal-body">
+                <pre id="cube" aria-hidden="true">
+  ┌────────┐
+ /        /│
+└────────┘ │
+│  cubicle │/
+└────────┘</pre>
+              </div>
+              <div class="art-caption"><span class="pn">01</span> / terminal graphics</div>
+            </div>
+          </div>
+          <div class="project-grid">
+            <article class="project-card reveal" data-project="echostar" data-pinned="1">
+              <div class="card-art chess-art">
+                <div class="chess-board" aria-hidden="true">
+                  <span>♜︎</span><span>♞︎</span><span>♝︎</span><span>♛︎</span><span>♚︎</span
+                  ><span>♝︎</span><span>♞︎</span><span>♜︎</span>
+                </div>
+                <div class="art-caption"><span class="pn">02</span> / adaptive chess</div>
+              </div>
+              <div class="card-meta">
+                <p class="tiny-label" data-repo="echostar">python · ★ 0 · pushed 8d ago</p>
+                <h3>EchoStar</h3>
+                <p>
+                  A chess engine that learns how you play, then plays your style while staying
+                  correct. Stockfish keeps it honest, and one dial trades “very much you” for
+                  “near-perfect”. A working prototype with a Rust port.
+                </p>
+                <a
+                  class="text-link"
+                  href="https://github.com/nomadx3dg/echostar"
+                  target="_blank"
+                  rel="noreferrer"
+                  >explore project <span>↗︎</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card reveal" data-project="unprompted-ai" data-pinned="0">
+              <div class="card-art ai-art byte-art" aria-hidden="true">
+                <div class="bytes">
+                  <small>bytes in → next byte out</small>
+                  <div class="byte-row hex">
+                    <span>4e</span><span>6f</span><span>6d</span><span>61</span><span>64</span
+                    ><span class="next"></span>
+                  </div>
+                  <div class="byte-row chr">
+                    <span>N</span><span>o</span><span>m</span><span>a</span><span>d</span
+                    ><span class="next"></span>
+                  </div>
+                </div>
+                <div class="art-caption"><span class="pn">03</span> / language models</div>
+              </div>
+              <div class="card-meta">
+                <p class="tiny-label" data-repo="unprompted-ai">python · ★ 0 · pushed today</p>
+                <h3>Unprompted AI</h3>
+                <p>
+                  A compact byte-level language model trained from random weights on local text
+                  (English, Bahasa Indonesia and Python), built to run on modest hardware, Android
+                  phones included.
+                </p>
+                <a
+                  class="text-link"
+                  href="https://github.com/nomadx3dg/Unprompted-AI"
+                  target="_blank"
+                  rel="noreferrer"
+                  >explore project <span>↗︎</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card reveal" data-project="vigilante.web" data-pinned="0">
+              <div class="card-art web-art">
+                <div class="browser-frame">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>vigilante.web</span></div>
+                  <div class="browser-content">
+                    <b>build<br />something<br /><em>different.</em></b>
+                    <div class="browser-lines"><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+                <div class="art-caption"><span class="pn">04</span> / web experiment</div>
+              </div>
+              <div class="card-meta">
+                <p class="tiny-label" data-repo="vigilante.web">
+                  javascript · ★ 0 · pushed 13d ago
+                </p>
+                <h3>Vigilante.web</h3>
+                <p>
+                  My personal site: a music player, a live GitHub activity card and a title you can
+                  play with. React and Vite, no backend.
+                </p>
+                <a
+                  class="text-link"
+                  href="https://github.com/nomadx3dg/vigilante.web"
+                  target="_blank"
+                  rel="noreferrer"
+                  >explore project <span>↗︎</span></a
+                ><a
+                  class="text-link"
+                  href="https://nomadx3dg.vercel.app"
+                  target="_blank"
+                  rel="noreferrer"
+                  >live site <span>↗︎</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card extra-card reveal">
+              <div class="card-art extra-art">
+                <div class="crosshair">＋</div>
+                <div class="art-caption">always in progress</div>
+              </div>
+              <div class="card-meta">
+                <p class="tiny-label">miscellaneous · prototypes</p>
+                <h3>More experiments</h3>
+                <p>Small tools, half-finished ideas and things that started with “what if?”.</p>
+                <a
+                  class="text-link"
+                  href="https://github.com/nomadx3dg?tab=repositories"
+                  target="_blank"
+                  rel="noreferrer"
+                  >all repositories <span>↗︎</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Areas of interest">
+        <div class="ticker-track">
+          <span>curiosity</span><b>✳︎</b><span>philosophy</span><b>✳︎</b><span>programming</span
+          ><b>✳︎</b><span>drawing</span><b>✳︎</b><span>inventing</span><b>✳︎</b><span>curiosity</span
+          ><b>✳︎</b><span>philosophy</span><b>✳︎</b><span>programming</span><b>✳︎</b
+          ><span>drawing</span><b>✳︎</b><span>inventing</span><b>✳︎</b>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <div class="container about-layout">
+          <div class="reveal">
+            <p class="tiny-label">a little about me</p>
+            <h2 class="display-heading">
+              philosophy,<br /><span>code &amp;</span><br /><span>drawing</span>
+            </h2>
+            <p class="about-caption">
+              and a habit of building my own fix when something annoys me enough.
+            </p>
+          </div>
+          <div class="about-copy reveal">
+            <div class="portrait-placeholder">
+              <div class="portrait-mark">n<span>.</span></div>
+              <img
+                src="https://github.com/nomadx3dg.png?size=480"
+                alt="Nomad’s GitHub avatar"
+                width="480"
+                height="480"
+                loading="lazy"
+                decoding="async"
+                onerror="this.remove()"
+              /><small>nomadx3dg / probably awake</small>
+            </div>
+            <p>
+              I’m Nomad, a student and a maker. I’m into philosophy, programming and drawing, and I
+              want to invent things.
+            </p>
+            <p>
+              I build small, slightly weird tools and half-finished experiments, usually late at
+              night. Always up for teaming up on something fun.
+            </p>
+            <dl class="now">
+              <div>
+                <dt>working on</dt>
+                <dd>something new, details soon</dd>
+              </div>
+              <div>
+                <dt>learning</dt>
+                <dd>about this life</dd>
+              </div>
+              <div>
+                <dt>ask me about</dt>
+                <dd>philosophy, programming, drawing</dd>
+              </div>
+              <div>
+                <dt>based in</dt>
+                <dd>indonesia</dd>
+              </div>
+            </dl>
+            <a
+              class="text-link"
+              href="https://github.com/nomadx3dg"
+              target="_blank"
+              rel="noreferrer"
+              >find me on github <span>↗︎</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="stack section-pad" id="stack">
+        <div class="container">
+          <div class="section-kicker reveal">
+            <span>tools of the trade</span><span>not a complete list</span>
+          </div>
+          <div class="stack-grid">
+            <article class="stack-item reveal">
+              <span class="stack-num">01</span>
+              <h3>systems & low-level</h3>
+              <p>Rust · C · C++ · Go</p>
+              <span class="stack-glyph">⌘</span>
+            </article>
+            <article class="stack-item reveal">
+              <span class="stack-num">02</span>
+              <h3>web & interfaces</h3>
+              <p>JavaScript · HTML · CSS · React · Vite</p>
+              <span class="stack-glyph">⌗</span>
+            </article>
+            <article class="stack-item reveal">
+              <span class="stack-num">03</span>
+              <h3>python & models</h3>
+              <p>Python · PyTorch · SQL</p>
+              <span class="stack-glyph">⌁</span>
+            </article>
+            <article class="stack-item reveal">
+              <span class="stack-num">04</span>
+              <h3>daily drivers</h3>
+              <p>Linux · Git · Neovim · GitHub Actions</p>
+              <span class="stack-glyph">✳︎</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wide-statement section-pad">
+        <div class="container statement-inner reveal">
+          <p>when something annoys me enough, i make</p>
+          <h2>my own <span>fix</span></h2>
+          <p>Small, a little weird, and built because I wanted it to exist.</p>
+        </div>
+      </section>
+
+      <section class="wall section-pad" id="wall">
+        <div class="container">
+          <div class="section-kicker reveal">
+            <span>the pixel wall</span><span id="wall-count">19 pixels</span>
+          </div>
+          <div class="reveal">
+            <div
+              id="grid"
+              class="wall-grid"
+              role="group"
+              aria-label="Collaborative pixel wall, 32 columns by 16 rows"
+            ></div>
+            <div class="wall-tools">
+              <p class="tiny-label">
+                painted by visitors through github issues. tap a square, pick a colour, then paint
+                it. one pixel each, every 5 minutes.
+              </p>
+              <div id="swatches" role="group" aria-label="Colour"></div>
+              <a
+                id="paint"
+                class="glass glass-accent"
+                href="https://github.com/nomadx3dg/nomadx3dg/issues/new?template=paint.yml"
+                target="_blank"
+                rel="noreferrer"
+                ><span id="pos">paint a pixel</span> <span>↗︎</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="links-section section-pad" id="links">
+        <div class="container">
+          <div class="section-kicker reveal">
+            <span>elsewhere on the internet</span><span>say hi</span>
+          </div>
+          <div class="links-grid reveal">
+            <a href="https://github.com/nomadx3dg" target="_blank" rel="noreferrer"
+              ><span><b>GitHub</b><small>code & experiments</small></span
+              ><i>↗︎</i></a
+            ><a href="https://nomadx3dg.vercel.app" target="_blank" rel="noreferrer"
+              ><span><b>Website</b><small>the vigilante.web build</small></span
+              ><i>↗︎</i></a
+            ><a href="https://www.tiktok.com/@nomadx3dg" target="_blank" rel="noreferrer"
+              ><span><b>TikTok</b><small>@nomadx3dg</small></span
+              ><i>↗︎</i></a
+            ><a href="mailto:moqxcz@gmail.com"
+              ><span><b>Email</b><small>send a message</small></span
+              ><i>↗︎</i></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="container contact-inner">
+          <div class="contact-copy reveal">
+            <p class="tiny-label">have something in mind?</p>
+            <h2 class="display-heading">
+              let's make<br /><span>something</span><br /><span>interesting.</span>
+            </h2>
+            <p>
+              Always up for teaming up on something fun. Ideas, questions, weird projects: my inbox
+              is open.
+            </p>
+            <a class="contact-email" href="mailto:moqxcz@gmail.com"
+              >moqxcz@gmail.com <span>↗︎</span></a
+            >
+          </div>
+          <form
+            class="contact-form reveal"
+            id="contact-form"
+            action="mailto:moqxcz@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <p class="tiny-label">or leave a message</p>
+            <label><span>your name</span><input name="name" placeholder="NAME" required /></label
+            ><label
+              ><span>your email</span
+              ><input type="email" name="email" placeholder="EMAIL" required /></label
+            ><label
+              ><span>what's on your mind?</span
+              ><textarea name="message" rows="4" placeholder="MESSAGE" required></textarea></label
+            ><button class="glass glass-accent send-button" type="submit">
+              compose email <span>↗︎</span>
+            </button>
+            <p class="form-note">opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top">nomadx3dg</a>
+          <p>
+            Nomad, a student and a maker. Small, slightly weird tools and half-finished experiments.
+          </p>
+        </div>
+        <nav>
+          <b>explore</b><a href="#projects">projects</a><a href="#about">about</a
+          ><a href="#stack">stack</a><a href="#contact">contact</a
+          ><a href="settings.html">settings</a>
+        </nav>
+        <nav>
+          <b>elsewhere</b
+          ><a href="https://github.com/nomadx3dg" target="_blank" rel="noreferrer">github</a
+          ><a href="https://github.com/nomadx3dg?tab=repositories" target="_blank" rel="noreferrer"
+            >repositories</a
+          ><a href="https://nomadx3dg.vercel.app" target="_blank" rel="noreferrer">website</a
+          ><a href="https://www.tiktok.com/@nomadx3dg" target="_blank" rel="noreferrer">tiktok</a
+          ><a href="mailto:moqxcz@gmail.com">email</a>
+        </nav>
+        <nav>
+          <b>built with</b><span>late nights</span><span>a terminal</span><span>and neovim</span>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> nomadx3dg</p>
+        <p>made with love by Nomad</p>
+        <a href="#top">back to top ↑</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
